@@ -1,54 +1,81 @@
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --all-features
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --all-features
 Features: test-name=rust-smallvec:@
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features --features arbitrary
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features arbitrary
 Features: test-name=librust-smallvec-dev:arbitrary
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features --features const_generics
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features const_generics
 Features: test-name=librust-smallvec-dev:const_generics
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features --features const_new
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features const_new
 Features: test-name=librust-smallvec-dev:const_new
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets 
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets
 Features: test-name=librust-smallvec-dev:default
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features --features may_dangle
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features drain_filter
+Features: test-name=librust-smallvec-dev:drain_filter
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features drain_keep_rest
+Features: test-name=librust-smallvec-dev:drain_keep_rest
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features malloc_size_of
+Features: test-name=librust-smallvec-dev:malloc_size_of
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
+
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features may_dangle
 Features: test-name=librust-smallvec-dev:may_dangle
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features --features serde
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features serde
 Features: test-name=librust-smallvec-dev:serde
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features --features specialization
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features specialization
 Features: test-name=librust-smallvec-dev:specialization
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features --features union
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features union
 Features: test-name=librust-smallvec-dev:union
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features --features write
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features --features write
 Features: test-name=librust-smallvec-dev:write
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64
 
-Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.9.0 --all-targets --no-default-features
+Test-Command: /usr/share/cargo/bin/cargo-auto-test smallvec 1.16.2 --all-targets --no-default-features
 Features: test-name=librust-smallvec-dev:
-Depends: dh-cargo (>= 18), librust-bincode-1+default-dev (>= 1.0.1-~~), @
-Restrictions: allow-stderr, skip-not-installable
+Depends: dh-cargo (>= 33~), rustc, librust-bincode-1+default-dev (>= 1.0.1), @
+Restrictions: allow-stderr
+Architecture: !riscv64

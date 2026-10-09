@@ -1,3 +1,65 @@
+rust-smallvec (1.16.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package smallvec 1.16.2 from crates.io using debcargo 2.8.4
+
+ -- Colin Watson <cjwatson@debian.org>  Fri, 09 Oct 2026 09:19:18 +0100
+
+rust-smallvec (1.15.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package smallvec 1.15.2 from crates.io using debcargo 2.8.3
+  * Refresh patches
+  * Disable debugger_visualizer feature due to missing file
+
+ -- Eric Dorland <eric@debian.org>  Sun, 05 Jul 2026 13:24:08 -0400
+
+rust-smallvec (1.15.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package smallvec 1.15.1 from crates.io using debcargo 2.7.10
+  * Remove impl_bincode for now, as bincode 2 and unty aren't yet packaged
+    in Debian.
+
+ -- Colin Watson <cjwatson@debian.org>  Thu, 21 Aug 2025 14:48:44 +0100
+
+rust-smallvec (1.13.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package smallvec 1.13.2 from crates.io using debcargo 2.6.1
+
+ -- Colin Watson <cjwatson@debian.org>  Sun, 01 Sep 2024 18:10:03 +0100
+
+rust-smallvec (1.13.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package smallvec 1.13.1 from crates.io using debcargo 2.6.1 (Closes: #1064652, #1067049)
+
+ -- Peter Michael Green <plugwash@debian.org>  Sun, 17 Mar 2024 19:51:09 +0000
+
+rust-smallvec (1.11.2-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package smallvec 1.11.2 from crates.io using debcargo 2.6.1
+  * Add patch to fix tests on 32-bit.
+
+ -- Peter Michael Green <plugwash@debian.org>  Tue, 28 Nov 2023 09:29:44 +0000
+
+rust-smallvec (1.11.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * Package smallvec 1.11.1 from crates.io using debcargo 2.6.0 (Closes: #1054034)
+  * Remove dev-dependencies on debugger_test and debugger_test_parser, they
+    are not in Debian and do not seem to actually be needed.
+
+ -- Peter Michael Green <plugwash@debian.org>  Fri, 17 Nov 2023 01:22:18 +0000
+
+rust-smallvec (1.11.0-1) unstable; urgency=medium
+
+  * Package smallvec 1.11.0 from crates.io using debcargo 2.6.0
+
+ -- kpcyrd <git@rxv.cc>  Thu, 27 Jul 2023 18:12:36 +0200
+
 rust-smallvec (1.9.0-1) unstable; urgency=medium
 
   * Team upload.

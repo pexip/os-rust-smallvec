@@ -1,19 +1,20 @@
 Source: rust-smallvec
 Section: rust
-Priority: optional
-Build-Depends: debhelper (>= 12),
- dh-cargo (>= 25),
- cargo:native <!nocheck>,
+Build-Depends: debhelper-compat (= 13),
+ dh-sequence-cargo
+Build-Depends-Arch: cargo:native <!nocheck>,
  rustc:native <!nocheck>,
  libstd-rust-dev <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Uploaders:
  kpcyrd <git@rxv.cc>,
  Wolfgang Silbermayr <wolfgang@silbermayr.at>
-Standards-Version: 4.5.1
+Standards-Version: 4.7.4
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/smallvec]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/smallvec
-Rules-Requires-Root: no
+Homepage: https://github.com/servo/rust-smallvec
+X-Cargo-Crate: smallvec
+X-Cargo-Crate-Version: 1.16.2
 
 Package: librust-smallvec-dev
 Architecture: any
@@ -21,12 +22,16 @@ Multi-Arch: same
 Depends:
  ${misc:Depends},
  librust-arbitrary-1+default-dev,
+ librust-malloc-size-of-0.1-dev,
  librust-serde-1-dev
 Provides:
  librust-smallvec+arbitrary-dev (= ${binary:Version}),
  librust-smallvec+const-generics-dev (= ${binary:Version}),
  librust-smallvec+const-new-dev (= ${binary:Version}),
  librust-smallvec+default-dev (= ${binary:Version}),
+ librust-smallvec+drain-filter-dev (= ${binary:Version}),
+ librust-smallvec+drain-keep-rest-dev (= ${binary:Version}),
+ librust-smallvec+malloc-size-of-dev (= ${binary:Version}),
  librust-smallvec+may-dangle-dev (= ${binary:Version}),
  librust-smallvec+serde-dev (= ${binary:Version}),
  librust-smallvec+specialization-dev (= ${binary:Version}),
@@ -37,31 +42,39 @@ Provides:
  librust-smallvec-1+const-generics-dev (= ${binary:Version}),
  librust-smallvec-1+const-new-dev (= ${binary:Version}),
  librust-smallvec-1+default-dev (= ${binary:Version}),
+ librust-smallvec-1+drain-filter-dev (= ${binary:Version}),
+ librust-smallvec-1+drain-keep-rest-dev (= ${binary:Version}),
+ librust-smallvec-1+malloc-size-of-dev (= ${binary:Version}),
  librust-smallvec-1+may-dangle-dev (= ${binary:Version}),
  librust-smallvec-1+serde-dev (= ${binary:Version}),
  librust-smallvec-1+specialization-dev (= ${binary:Version}),
  librust-smallvec-1+union-dev (= ${binary:Version}),
  librust-smallvec-1+write-dev (= ${binary:Version}),
- librust-smallvec-1.9-dev (= ${binary:Version}),
- librust-smallvec-1.9+arbitrary-dev (= ${binary:Version}),
- librust-smallvec-1.9+const-generics-dev (= ${binary:Version}),
- librust-smallvec-1.9+const-new-dev (= ${binary:Version}),
- librust-smallvec-1.9+default-dev (= ${binary:Version}),
- librust-smallvec-1.9+may-dangle-dev (= ${binary:Version}),
- librust-smallvec-1.9+serde-dev (= ${binary:Version}),
- librust-smallvec-1.9+specialization-dev (= ${binary:Version}),
- librust-smallvec-1.9+union-dev (= ${binary:Version}),
- librust-smallvec-1.9+write-dev (= ${binary:Version}),
- librust-smallvec-1.9.0-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+arbitrary-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+const-generics-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+const-new-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+default-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+may-dangle-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+serde-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+specialization-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+union-dev (= ${binary:Version}),
- librust-smallvec-1.9.0+write-dev (= ${binary:Version})
+ librust-smallvec-1.16-dev (= ${binary:Version}),
+ librust-smallvec-1.16+arbitrary-dev (= ${binary:Version}),
+ librust-smallvec-1.16+const-generics-dev (= ${binary:Version}),
+ librust-smallvec-1.16+const-new-dev (= ${binary:Version}),
+ librust-smallvec-1.16+default-dev (= ${binary:Version}),
+ librust-smallvec-1.16+drain-filter-dev (= ${binary:Version}),
+ librust-smallvec-1.16+drain-keep-rest-dev (= ${binary:Version}),
+ librust-smallvec-1.16+malloc-size-of-dev (= ${binary:Version}),
+ librust-smallvec-1.16+may-dangle-dev (= ${binary:Version}),
+ librust-smallvec-1.16+serde-dev (= ${binary:Version}),
+ librust-smallvec-1.16+specialization-dev (= ${binary:Version}),
+ librust-smallvec-1.16+union-dev (= ${binary:Version}),
+ librust-smallvec-1.16+write-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+arbitrary-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+const-generics-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+const-new-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+default-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+drain-filter-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+drain-keep-rest-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+malloc-size-of-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+may-dangle-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+serde-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+specialization-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+union-dev (= ${binary:Version}),
+ librust-smallvec-1.16.2+write-dev (= ${binary:Version})
 Description: Store up to a small number of items on the stack - Rust source code
- This package contains the source for the Rust smallvec crate, packaged by
- debcargo for use with cargo and dh-cargo.
+ Source code for Debianized Rust crate "smallvec"
