@@ -1,0 +1,48 @@
+Description: Remove impl_bincode for now
+ bincode 2 and unty aren't yet packaged in Debian.  This patch can be
+ dropped once they are.
+Author: Colin Watson <cjwatson@debian.org>
+Forwarded: not-needed
+Last-Update: 2026-10-09
+---
+This patch header follows DEP-3: http://dep.debian.net/deps/dep3/
+
+Index: b/Cargo.toml
+===================================================================
+--- a/Cargo.toml
++++ b/Cargo.toml
+@@ -54,10 +54,6 @@
+ const_new = ["const_generics"]
+ drain_filter = []
+ drain_keep_rest = ["drain_filter"]
+-impl_bincode = [
+-    "bincode",
+-    "unty",
+-]
+ may_dangle = []
+ specialization = []
+ union = []
+@@ -71,11 +67,6 @@
+ version = "1"
+ optional = true
+ 
+-[dependencies.bincode]
+-version = "2"
+-optional = true
+-default-features = false
+-
+ [dependencies.malloc_size_of]
+ version = "0.1"
+ optional = true
+@@ -86,11 +77,6 @@
+ optional = true
+ default-features = false
+ 
+-[dependencies.unty]
+-version = "0.0.4"
+-optional = true
+-default-features = false
+-
+ [dev-dependencies.bincode1]
+ version = "1.0.1"
+ package = "bincode"
