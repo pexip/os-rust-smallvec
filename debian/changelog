@@ -1,3 +1,9 @@
+rust-smallvec (1.16.2-1+deb14u0+pexip25u1) pexip-trixie; urgency=medium
+
+  * Fix version
+
+ -- Huw Jones <huw@pexip.com>  Mon, 14 Dec 2026 15:37:57 +0000
+
 rust-smallvec (1.16.2-1+deb13u0+pexip25u1) pexip-trixie; urgency=medium
 
   * Backport from forky to support backport of rpds-py.
